@@ -1,22 +1,20 @@
-# Arnime — Nonton Anime Subtitle Indonesia Tanpa Ribet!
+# ARNIME v1.2.5
 
-Arnime hadir di Android dengan tampilan modern, ultra-ringan, dan tanpa iklan yang mengganggu kenyamanan menontonmu.
-
-### 🌟 Yang Baru di Versi 1.1.0:
-- **Eksplorasi Genre Otomatis:** Buka menu Search dan langsung temukan anime dari berbagai genre tanpa perlu mengetik kata kunci.
-- **Filter Cepat per Genre:** Pilih Action, Romance, Comedy, Isekai, dan genre lainnya dengan satu ketukan.
-- **Scroll Position Preserved:** Posisi scroll tidak akan reset ke atas saat kamu kembali dari halaman detail anime.
-- **Modern Smooth Animation:** Bilah pencarian otomatis sembunyi secara halus saat scroll ke bawah untuk memaksimalkan tampilan poster.
+Pembaruan kali ini berfokus pada **notifikasi real-time**, peningkatan kenyamanan **pemutar video**, serta berbagai perbaikan stabilitas di seluruh halaman aplikasi.
 
 ---
 
-### 🔥 Fitur Utama:
-- 📱 **Pemutar Video Gestur Penuh:** Atur volume & kecerahan cukup usap layar, ketuk ganda untuk lompat detik, dan tahan untuk percepat 2x.
-- 📺 **Server Fleksibel & Multi Kualitas:** Pilihan 360p hingga 1080p dengan peralihan server otomatis bila ada gangguan.
-- 📥 **Unduh Episode:** Simpan episode ke penyimpanan perangkat untuk ditonton secara offline kapan saja.
-- 🔔 **Notifikasi Rilis:** Pemberitahuan otomatis saat episode anime favoritmu rilis.
-- 📅 **Jadwal Lengkap:** Pantau jadwal tayang anime kesayanganmu dari Senin sampai Minggu.
-- 💬 **Komunitas Chat:** Ngobrol dan diskusikan anime favorit bersama wibu lainnya secara real-time.
+### Fitur Baru
+- **Notifikasi Real-Time:** Pengumuman, rilis episode baru, serta balasan komentar dan Global Chat kini langsung masuk ke HP.
+- **Mode Picture-in-Picture (PiP):** Nonton anime sambil membuka aplikasi lain, lengkap dengan opsi aktif/nonaktif di menu **Pengaturan**.
+- **Tombol Bagikan di Detail Anime:** Bagikan anime favorit langsung dari pojok kanan atas halaman **Detail**.
+
+### Peningkatan & Perbaikan
+- **Komentar Episode Otomatis Update:** Daftar komentar di halaman tonton kini tersinkronisasi otomatis tanpa perlu memuat ulang halaman.
+- **Peningkatan Pemutar Video:** Perbaikan gestur kecerahan & audio, posisi tombol kunci layar yang lebih rapi, dan perbaikan *seekbar* agar lebih akurat saat digeser.
+- **Perbaikan Menyeluruh:** Penyempurnaan tampilan dan stabilitas pada halaman **Detail**, **Reader Manga**, **Pencarian**, **Jadwal**, **Unduhan**, dan **Profil**.
 
 ---
-🌐 **Website Arnime:** https://arnime.my.id
+
+**Website Resmi ARNIME:** https://arnime.my.id  
+**Download Aplikasi Resmi:** https://arnime.my.id/app
